@@ -1,0 +1,8 @@
+---
+title: "Curriculum Vitae"
+---
+
+My current academic CV will be available here.
+
+<!-- Upload your CV as cv.pdf in the repository root, then uncomment the next line. -->
+<!-- [Download CV (PDF)](cv.pdf) -->

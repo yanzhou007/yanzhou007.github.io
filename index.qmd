@@ -1,0 +1,25 @@
+---
+title: "About Me"
+---
+
+::: {.hero}
+# Yan Zhou
+
+**Assistant Professor of Instruction**  
+Department of Asian Languages and Cultures  
+Northwestern University
+
+*Language, culture, and social interaction*
+:::
+
+I received my Ph.D. in Chinese linguistics from the University of California, Los Angeles, and teach at Northwestern University as an Assistant Professor of Instruction.
+
+My research uses Conversation Analysis, Interactional Linguistics, and Corpus Linguistics to examine how people perform social actions in naturally occurring interaction, including linguistic formulations, visual and prosodic practices, and sequential organization.
+
+I study everyday conversation and institutional interaction, including classroom interaction and political interviews. My teaching interests include Mandarin language education and inclusive language classrooms.
+
+[Research](research.qmd) · [Publications](publications.qmd) · [Teaching](teaching.qmd)
+
+**Contact:** [yan.zhou8130@gmail.com](mailto:yan.zhou8130@gmail.com) · [ResearchGate](https://www.researchgate.net/profile/Yan_Zhou84)
+
+<!-- Optional: add your own professional photograph to images/ and insert ![](images/portrait.jpg) -->

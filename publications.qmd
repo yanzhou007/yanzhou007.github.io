@@ -1,0 +1,14 @@
+---
+title: "Publications"
+---
+
+## Selected peer-reviewed publications
+
+- Zhou, Yan. (2022). Revisiting the modal verb *huì* with an interactional linguistic approach. *Languages, 7*(4), 294. [DOI](https://doi.org/10.3390/languages7040294)
+- Zhou, Yan. (2022). Questioning Chinese government officials on a live broadcast TV program: Shifted second-person pronouns and journalists’ stance and identity. *Text & Talk*. [DOI](https://doi.org/10.1515/text-2020-0224)
+- Zhou, Yan. (2021). Accented Mandarin and teaching linguistic diversity in the Chinese second language classroom. *International Journal of Chinese Language Education, 9*, 147–178.
+- Tao, Hongyin, Liz Carter, Helen Wan, and Yan Zhou. (2021). Inclusive education in Chinese as a second/foreign language: An overview and research agenda. *International Journal of Chinese Language Education, 9*, 1–16.
+- Zhou, Y. (2020). The principle of proportionality: Consequentiality and promises in Mandarin conversation. *Chinese Language and Discourse, 11*(1), 107–133.
+- Zhou, Y. (2019). What are speakers doing when they pretend to be uncertain: Actions with a non-committal epistemic stance in Mandarin conversation. *Chinese Language and Discourse, 10*(2), 187–223.
+
+<!-- Verify formatting, add newer publications and edited issues before publishing. -->
